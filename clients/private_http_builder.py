@@ -5,7 +5,7 @@ from clients.authentications.authentications_client import get_authentication_cl
 from clients.authentications.authentications_schema import LoginRequestSchema
 
 
-class AuthenticationUserSchema(BaseModel):
+class AuthenticationUserSchema(BaseModel, frozen=True):
     email: str
     password: str
 
